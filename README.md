@@ -138,7 +138,8 @@ The full integrated branch was verified on 12 November 2026 with JDK 25 and Mave
 
 ## Detailed English reports
 
-- [Illustrated project report (DOCX)](docs/Event-Studio-Project-Report.docx)
+- [Final illustrated project report (PDF)](docs/Event-Studio-Final-Report.pdf)
+- [Repository link and commit history](GITHUB-LINK.md)
 - [Strategy, Observer, booking and JSON storage](docs/report-booking.md)
 - [Factory Method, Facade, summary and export](docs/report-gui-facade.md)
 - [Builder, Decorator, validation and event management](docs/report-model-builder.md)
@@ -147,7 +148,7 @@ The full integrated branch was verified on 12 November 2026 with JDK 25 and Mave
 
 - Events and bookings survive a restart; configured service packages currently live only in `EventFacade` memory and must be configured again after restart.
 - The summary treats customer names as strings, so two people with the same name are not distinct participant identities.
-- The illustrated DOCX report includes diagrams and interface screenshots. The course requires a PDF report, which still needs to be exported and submitted. The README diagrams provide class and sequence views in Mermaid.
+- The final PDF report includes the required diagrams, interface screenshots, test results, and individual contributions. The README diagrams provide additional class and sequence views in Mermaid.
 - The GUI's file chooser and overwrite confirmation require a manual check in a graphical environment.
 
 Java/Swing, Jackson, JUnit, and Maven are used in the implementation.
